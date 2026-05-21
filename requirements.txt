@@ -1,0 +1,29 @@
+# Waifu - Generation Pipeline
+# AI-powered social media content generation for Instagram/TikTok
+
+# Core dependencies
+requests>=2.31.0
+dropbox>=11.36.2
+pandas>=2.0.0
+rich>=13.0.0
+Pillow>=10.0.0
+numpy<2.0  # MediaPipe compatibility
+
+# Telegram integration
+python-telegram-bot==13.15
+
+# AI/ML for cropping (optional but recommended)
+opencv-python>=4.8.0
+mediapipe>=0.10.0
+scikit-image>=0.21.0
+
+# Video generation
+moviepy>=1.0.3
+
+# Configuration management
+python-dotenv>=1.0.0
+
+# Development (optional)
+# pytest>=7.4.0
+# black>=23.0.0
+# flake8>=6.0.0

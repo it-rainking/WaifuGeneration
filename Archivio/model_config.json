@@ -1,0 +1,53 @@
+{
+  "WaifuDiffusion15": {
+    "model_aliases": ["WaifuDiffusion", "waifu", "WD15"],
+    "vae": "anime.vae.pt",
+    "presets": [
+      { "id": "anime_soft", "desc": "morbido, colori pastello" },
+      { "id": "anime_detailed", "desc": "anime realistico e dettagliato" },
+      { "id": "cute", "desc": "kawaii, leggero" },
+      { "id": "cyberpunk", "desc": "neon, notturno" },
+      { "id": "fantasy", "desc": "epico, magico" },
+      { "id": "dark", "desc": "gotico, contrasto marcato" },
+      { "id": "sketch", "desc": "lineart/bozzetto" },
+      { "id": "painterly", "desc": "digitale pittorico" }
+    ],
+    "default_preset": "anime_detailed",
+    "default_upscaler": "R-ESRGAN 4x+ Anime6B",
+    "loras": [
+      { "id": "waifu_expressions", "default_weight": 0.8 },
+      { "id": "anime_poses", "default_weight": 0.7 }
+    ]
+  },
+
+  "RealisticVision": {
+    "model_aliases": ["RealisticVision", "Realistic", "RV"],
+    "vae": "vae-ft-mse-840000-ema-pruned.vae.pt",
+    "presets": [
+      { "id": "photorealistic", "desc": "stile fotografico naturale" },
+      { "id": "cinematic", "desc": "effetto filmico, luci drammatiche" },
+      { "id": "dark", "desc": "gotico, contrasto marcato" },
+      { "id": "fantasy", "desc": "epico, magico" },
+      { "id": "cyberpunk", "desc": "neon, futuristico" }
+    ],
+    "default_preset": "photorealistic",
+    "default_upscaler": "ESRGAN 4x",
+    "loras": [
+      { "id": "realistic_skin", "default_weight": 0.8 },
+      { "id": "cinematic_faces", "default_weight": 0.7 }
+    ]
+  },
+
+  "Generic": {
+    "model_aliases": ["anything", "anything-v5", "general"],
+    "vae": null,
+    "presets": [
+      { "id": "anime_detailed", "desc": "anime realistico e dettagliato" },
+      { "id": "photorealistic", "desc": "stile fotografico naturale" },
+      { "id": "cyberpunk", "desc": "neon, futuristico" }
+    ],
+    "default_preset": "anime_detailed",
+    "default_upscaler": "ESRGAN 4x",
+    "loras": []
+  }
+}

@@ -1,0 +1,70 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.pyc
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+Icon?
+
+# Environment variables and credentials
+.env
+.env.*
+*.txt
+!requirements.txt
+
+# Specific credential files
+TOKEN_DROPBOX.txt
+DROPBOX_ACCESS_TOKEN.txt
+TELEGRAM_BOT_TOKEN.txt
+TELEGRAM_CHAT_ID.txt
+EMAIL_CREDENTIALS.txt
+RUNPOD_API_URL.txt
+RUNPOD_API_KEY.txt
+dropbox_tokens.txt
+
+# Output directories
+workspace/
+outputs/
+output/
+cropped/
+frames/
+videos/
+carousel/
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+temp/
+.cache/
+
+# Generated files
+*.mp4
+*.png
+*.jpg
+*.jpeg
+!logo.png
+!watermark.png
+
+# Archive
+archive/
+backup/
